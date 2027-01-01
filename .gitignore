@@ -1,0 +1,13 @@
+# Local environment and private data
+/bin/
+/env/
+/include/
+/lib/
+/pyvenv.cfg
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+.env.*
+.DS_Store
+/todos/local_settings.py
